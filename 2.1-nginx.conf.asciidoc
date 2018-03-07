@@ -1,16 +1,15 @@
 # 2.1 nginx.conf
 
-`
- #*user  nobody;
-   worker_processes  8;
+----
+  #*user  nobody;
+  worker_processes  8;
+  #*pid        logs/nginx.pid;
 
- #*error_log  logs/error.log;
- #*error_log  logs/error.log  notice;
- #*error_log  logs/error.log  info;
+  #*error_log  logs/error.log;
+  #*error_log  logs/error.log  notice;
+  #*error_log  logs/error.log  info;
    error_log  logs/error.log  warn;
-
-  #* pid        logs/nginx.pid;
-
+  
 
   events {
      worker_connections  20480;
@@ -21,4 +20,4 @@
 
   #* for WEB Server
   include nginx_http.conf;
-`
+----
