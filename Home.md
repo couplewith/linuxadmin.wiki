@@ -26,5 +26,5 @@ Nginx installation
 ​
 * [2.4 가상호스트 설정](https://github.com/couplewith/linuxadmin/wiki/2.4-vhost_www.conf)
 ​
-* [2.5 SSL 설정] (https://github.com/couplewith/linuxadmin/wiki/2.5-vhost_SSL.conf)
+* [2.5 SSL 설정](https://github.com/couplewith/linuxadmin/wiki/2.5-vhost_SSL.conf)
 ​
